@@ -1,5 +1,5 @@
 ⚠️ [DEPRECATED / УСТАРЕЛО]
-Эта программа больше не актуальна! Все исправления идут в EDvoices
+Эта программа больше не актуальна! Все исправления идут в EDvoices 
 👉 Скачать актуальную версию можно здесь: [EDvoices](https://github.com/Blackview5g/EDvoices/releases)
 
 # EDvoicesFix 🛠️
